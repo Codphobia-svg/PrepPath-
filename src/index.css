@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "ADLaM Display", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --color-brand: #7C2AE8;
+  --color-brand-dark: #6318C9;
+  --color-brand-light: #F3EBFF;
+  --color-lime-accent: #C7EC73;
+  --color-lavender-accent: #C4A5F7;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    color: #111827;
+    background-color: #ffffff;
+  }
+
+  h1, h2, .font-display {
+    font-family: "ADLaM Display", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.shadow-nav {
+  box-shadow: 0 6px 24px -4px rgba(17, 24, 39, 0.08), 0 2px 8px -2px rgba(17, 24, 39, 0.04);
+}
+
+.shadow-card-soft {
+  box-shadow: 0 8px 30px -6px rgba(17, 24, 39, 0.07), 0 2px 10px -2px rgba(17, 24, 39, 0.04);
+}
+
+.shadow-login-modal {
+  box-shadow: 0 25px 70px -15px rgba(17, 24, 39, 0.25);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatSlow 6s ease-in-out 1.5s infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
